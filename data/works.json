@@ -1002,5 +1002,27 @@
       "記事・メルマガ解説"
     ],
     "published": true
+  },
+  {
+    "id": 65,
+    "type": "gallery",
+    "title": "週刊Life is beautiful 2026年7月28日号",
+    "tool": "Claude Code + Codex CLI (GPT-image-2)",
+    "date": "2026-12",
+    "images": [
+      "images/generated/Codex_nakajimasatoshi_20260728.png",
+      "images/generated/Codex_nakajimasatoshi_20260728_2.png",
+      "images/generated/Codex_nakajimasatoshi_20260728_3.png",
+      "images/generated/Codex_nakajimasatoshi_20260728_4.png",
+      "images/generated/Codex_nakajimasatoshi_20260728_5.png"
+    ],
+    "prompt": "中島聡さんのメルマガ記事（1枚目：Frontier Diffusion & Control（Satya Nadellaのポスト）、2枚目：US judge approves Anthropic's 1.5 billion dollar settlement of copyright lawsuit、3枚目：Capital Allocation Is Dead、4枚目：「1から100の間でランダムな数字を言って」でLLMを特定できるという論文、5枚目：社員38人で売上80億円はなぜ可能なのか？）を貼り付けて、article-whiteboard-summaryスキルでホワイトボード風の1枚まとめに。記事ごとに「どの立ち位置で読むか（読む視点）」と「何がわかるか（So WHAT）」を添え、本体は3列で整理した。1枚目はMicrosoftの自社モデルMAIと「モデルの外側に切り出す」control、2枚目は著作権訴訟の和解と「学習はフェアユース、海賊版の入手は侵害」という線引き、3枚目は分析より世界観で投資する4つの戦略、4枚目はランダムな数字の癖をモデルの指紋にしてすり替えを見破る研究、5枚目は金沢のアルムの工作機械と、経験と勘を取り込んだフィジカルAI。紺＋黄色マーカーの2色。画像生成はCodex CLI経由のGPT-image-2。",
+    "tags": [
+      "Claude Code",
+      "ChatGPT",
+      "Work",
+      "記事・メルマガ解説"
+    ],
+    "published": true
   }
 ]
