@@ -1033,9 +1033,10 @@
     "date": "2026-12",
     "images": [
       "images/generated/Codex_nakajimasatoshi_20260804.png",
-      "images/generated/Codex_nakajimasatoshi_20260804_2.png"
+      "images/generated/Codex_nakajimasatoshi_20260804_2.png",
+      "images/generated/Codex_nakajimasatoshi_20260804_3.png"
     ],
-    "prompt": "中島聡さんのメルマガ記事（1枚目：AIインフラ投資、2枚目：Nvidia in talks with OpenAI to guarantee 250 billion dollar financing for data center）を貼り付けて、article-whiteboard-summaryスキルでホワイトボード風の1枚まとめに。記事ごとに「どの立ち位置で読むか（読む視点）」と「何がわかるか（So WHAT）」を添え、本体は3列で整理した。1枚目は大手4社で約110兆円という設備投資の規模と2つの理由、隠れ債務とtake or pay契約というお金の回し方、AIが資本集約型インフラ産業になりつつあるという見通し。2枚目はNvidiaがOpenAIのデータセンター資金を保証する話と、Nvidiaのお金がチップ代として戻る内側の円環・日本の公的資金で電源を用意し利益の9割が米国へ渡る外側の円環。紺＋黄色マーカーの2色。画像生成はCodex CLI経由のGPT-image-2。",
+    "prompt": "中島聡さんのメルマガ記事（1枚目：AIインフラ投資、2枚目：Nvidia in talks with OpenAI to guarantee 250 billion dollar financing for data center、3枚目：AI is igniting a love affair between Silicon Valley and the consulting industry）を貼り付けて、article-whiteboard-summaryスキルでホワイトボード風の1枚まとめに。記事ごとに「どの立ち位置で読むか（読む視点）」と「何がわかるか（So WHAT）」を添え、本体は3列で整理した。1枚目は大手4社で約110兆円という設備投資の規模と2つの理由、隠れ債務とtake or pay契約というお金の回し方、AIが資本集約型インフラ産業になりつつあるという見通し。2枚目はNvidiaがOpenAIのデータセンター資金を保証する話と、Nvidiaのお金がチップ代として戻る内側の円環・日本の公的資金で電源を用意し利益の9割が米国へ渡る外側の円環。3枚目はAI企業と大手コンサルが手を組む理由（業務に組み込む難しさと時代遅れへの危機感）と、AI導入を手伝う仕事の「特需」。紺＋黄色マーカーの2色。画像生成はCodex CLI経由のGPT-image-2。",
     "tags": [
       "Claude Code",
       "ChatGPT",
