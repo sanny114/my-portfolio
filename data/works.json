@@ -1024,5 +1024,21 @@
       "記事・メルマガ解説"
     ],
     "published": true
+  },
+  {
+    "id": 66,
+    "type": "image",
+    "title": "週刊Life is beautiful 2026年8月4日号",
+    "tool": "Claude Code + Codex CLI (GPT-image-2)",
+    "date": "2026-12",
+    "image": "images/generated/Codex_nakajimasatoshi_20260804.png",
+    "prompt": "中島聡さんのメルマガ記事（1枚目：AIインフラ投資）を貼り付けて、article-whiteboard-summaryスキルでホワイトボード風の1枚まとめに。記事ごとに「どの立ち位置で読むか（読む視点）」と「何がわかるか（So WHAT）」を添え、本体は3列で整理した。1枚目は大手4社で約110兆円という設備投資の規模と2つの理由、隠れ債務とtake or pay契約というお金の回し方、AIが資本集約型インフラ産業になりつつあるという見通し。紺＋黄色マーカーの2色。画像生成はCodex CLI経由のGPT-image-2。",
+    "tags": [
+      "Claude Code",
+      "ChatGPT",
+      "Work",
+      "記事・メルマガ解説"
+    ],
+    "published": true
   }
 ]
