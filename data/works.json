@@ -1053,9 +1053,10 @@
     "date": "2026-12",
     "images": [
       "images/generated/Codex_nakajimasatoshi_20260811.png",
-      "images/generated/Codex_nakajimasatoshi_20260811_2.png"
+      "images/generated/Codex_nakajimasatoshi_20260811_2.png",
+      "images/generated/Codex_nakajimasatoshi_20260811_3.png"
     ],
-    "prompt": "中島聡さんのメルマガ記事（1枚目：TeslaのFSD（自動運転）で長距離ドライブ、2枚目：MulmoTerminal）を貼り付けて、article-whiteboard-summaryスキルでホワイトボード風の1枚まとめに。記事ごとに「どの立ち位置で読むか（読む視点）」と「何がわかるか（So WHAT）」を添え、本体は3列で整理した。1枚目は片道約140kmをハンドル・ブレーキ・アクセルに一切触らずに走った体験と、自動運転が「アーリー・アダプター向け」から「なかった時代が想像できないもの」になるまでの普及の4段階、ロボタクシーより乗用車・トラックへの搭載が台数で桁違いに大きいという見立て。2枚目はClaude Codeの課金ルール変更をきっかけに生まれたMulmoTerminalと、AIを何台も並行で動かす時代のボトルネックは人間の認知で、エンジニアは飛行機に指示を出す管制官になるという話。紺＋黄色マーカーの2色。画像生成はCodex CLI経由のGPT-image-2。",
+    "prompt": "中島聡さんのメルマガ記事（1枚目：TeslaのFSD（自動運転）で長距離ドライブ、2枚目：MulmoTerminal、3枚目：Forward deployed engineers are the AI industry's latest talent obsession）を貼り付けて、article-whiteboard-summaryスキルでホワイトボード風の1枚まとめに。記事ごとに「どの立ち位置で読むか（読む視点）」と「何がわかるか（So WHAT）」を添え、本体は3列で整理した。1枚目は片道約140kmをハンドル・ブレーキ・アクセルに一切触らずに走った体験と、自動運転が「アーリー・アダプター向け」から「なかった時代が想像できないもの」になるまでの普及の4段階、ロボタクシーより乗用車・トラックへの搭載が台数で桁違いに大きいという見立て。2枚目はClaude Codeの課金ルール変更をきっかけに生まれたMulmoTerminalと、AIを何台も並行で動かす時代のボトルネックは人間の認知で、エンジニアは飛行機に指示を出す管制官になるという話。3枚目は顧客の現場に入り込んでAIを使えるようにするFDE（フォワード・デプロイド・エンジニア）の需要急増と、業界知識・現場の信頼・AIを動かした経験という3つの条件、日本のIT業界に求められる人月工数から成果報酬型への転換。紺＋黄色マーカーの2色。画像生成はCodex CLI経由のGPT-image-2。",
     "tags": [
       "Claude Code",
       "ChatGPT",
