@@ -1064,5 +1064,21 @@
       "記事・メルマガ解説"
     ],
     "published": true
+  },
+  {
+    "id": 68,
+    "type": "image",
+    "title": "週刊Life is beautiful 2026年8月18日号",
+    "tool": "Claude Code + Codex CLI (GPT-image-2)",
+    "date": "2026-12",
+    "image": "images/generated/Codex_nakajimasatoshi_20260818.png",
+    "prompt": "中島聡さんのメルマガ記事（ロボタクシーの時代に、なぜUberが有利なのか？）を貼り付けて、article-whiteboard-summaryスキルでホワイトボード風の1枚まとめに。「どの立ち位置で読むか（読む視点）」と「何がわかるか（So WHAT）」を添え、本体は3列で整理した。1日の中で大きく波打つ配車の需要、車を自前で持つ会社が迫られる「ピークに合わせて持つか、平均に合わせて抑えるか」の2択、土台の需要は自動運転車・ピークの波は人間のドライバーで受け持つ集約者（アグリゲーター）の二段構えと、それが成り立つ条件である「客の入口」を握っていること。紺＋黄色マーカーの2色。画像生成はCodex CLI経由のGPT-image-2。",
+    "tags": [
+      "Claude Code",
+      "ChatGPT",
+      "Work",
+      "記事・メルマガ解説"
+    ],
+    "published": true
   }
 ]
