@@ -1086,5 +1086,20 @@
       "記事・メルマガ解説"
     ],
     "published": true
+  },
+  {
+    "id": 69,
+    "type": "slide",
+    "title": "DXroom「AIに任せられることが増えた1年、人はどう育つ？」",
+    "tool": "Claude Code",
+    "date": "2026-12",
+    "thumbnail": "images/thumbnails/dxroom-20261227.png",
+    "url": "https://sanny114.github.io/dxroom-20261227/",
+    "memo": "2026年12月27日のDXroom登壇の資料。スライドを1枚ずつ、出典のリンクと一緒に見られるページ。スマホでも開ける。2026年のAIの良い面とマイナス面を振り返り、AIを使いながら人がどう育つかを考える内容。",
+    "tags": [
+      "Claude Code",
+      "登壇・勉強会"
+    ],
+    "published": true
   }
 ]
